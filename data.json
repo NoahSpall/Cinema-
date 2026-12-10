@@ -211,5 +211,17 @@
   "status": "queue",
   "position": -1.25,
   "seen_by": []
+ },
+ {
+  "id": "76444df6-5235-4020-afa4-ac7eef64868d",
+  "tmdb_id": 640,
+  "media_type": "movie",
+  "title": "Catch Me If You Can",
+  "year": "2002",
+  "poster": "/ctjEj2xM32OvBXCq8zAdK3ZrsAj.jpg",
+  "overview": "A true story about Frank Abagnale Jr. who, before his 19th birthday, successfully conned millions of dollars worth of checks as a Pan Am pilot, doctor, and legal prosecutor. An FBI agent makes it his mission to put him behind bars. But Frank not only eludes capture, he revels in the pursuit.",
+  "status": "queue",
+  "position": 7,
+  "seen_by": []
  }
 ]
