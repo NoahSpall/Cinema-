@@ -223,5 +223,17 @@
   "status": "queue",
   "position": -3.5,
   "seen_by": []
+ },
+ {
+  "id": "73ca05de-9529-4e7b-9072-868ed23c436c",
+  "tmdb_id": 648579,
+  "media_type": "movie",
+  "title": "The Unbearable Weight of Massive Talent",
+  "year": "2022",
+  "poster": "/aqhLeieyTpTUKPOfZ3jzo2La0Mq.jpg",
+  "overview": "Creatively unfulfilled and facing financial ruin, Nick Cage must accept a $1 million offer to attend the birthday of a dangerous superfan. Things take a wildly unexpected turn when Cage is recruited by a CIA operative and forced to live up to his own legend, channeling his most iconic and beloved on-screen characters in order to save himself and his loved ones.",
+  "status": "queue",
+  "position": 7,
+  "seen_by": []
  }
 ]
