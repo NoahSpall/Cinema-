@@ -233,5 +233,17 @@
   "status": "watching",
   "position": 7,
   "seen_by": []
+ },
+ {
+  "id": "e2a37fbc-3849-42bb-813b-713948d9f79b",
+  "tmdb_id": 273240,
+  "media_type": "tv",
+  "title": "Off Campus",
+  "year": "2026",
+  "poster": "/tcPc5ZMBO4y2BtCJMe3o2nwZb2B.jpg",
+  "overview": "Hannah Wells tutors hockey captain Garrett Graham to win over her crush. Their deal becomes real connection as they face their pasts. Friends Logan, Dean, Tucker, and Allie navigate college life and love.",
+  "status": "queue",
+  "position": 5,
+  "seen_by": []
  }
 ]
